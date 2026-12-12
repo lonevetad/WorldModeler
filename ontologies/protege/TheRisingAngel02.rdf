@@ -21,6 +21,168 @@
     
 
 
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregatingSentient -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregatingSentient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity"/>
+        <rdfs:comment>Aggregates sentient (living, somehow) beings</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+                    </owl:Restriction>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusRelation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#forestMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#forestMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#VegetableStationary"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#graphAlikeRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#graphAlikeRelation">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nationMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nationMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:complementOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextES -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextES">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextInSequence"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextInSequence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextInSequence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink"/>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#price -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#price">
@@ -62,9 +224,219 @@
     
 
 
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusRelation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#graphAlikeRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sourceOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sourceOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource"/>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#usableFor -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#usableFor"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#canInteractWith -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#canInteractWith">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name"/>
+        <rdfs:comment>Uniquely identifies an &quot;Enumeration&quot; individual and it&apos;s shared among all of its &quot;Items&quot;.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name"/>
+        <rdfs:comment>Uniquely identifies an &quot;Item&quot; individual of an &quot;Enumeration&quot; individual.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumOrdinal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumOrdinal">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumID"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID"/>
+        <rdfs:comment>Uniquely identifies an &quot;ExistenceStatus&quot; enumeration&apos;s item.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Uniquely identifies an &quot;ExistenceStatus&quot; enumeration and it&apos;s shared among all of its &quot;Items&quot;.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESFinal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESFinal">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESRoot -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESRoot">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESSpecial -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESSpecial">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isLiving -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isLiving">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isRenewable -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isRenewable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
     
 
 
@@ -79,10 +451,79 @@
     
 
 
-    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#AggregatedEntity -->
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation -->
 
-    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#AggregatedEntity">
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>Forests (aggregation of trees), ores veins, groups of sentient beings (guilds, friends, political groups, associations, schools, etc.), herds/flocks/etc.,</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Cave -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Cave">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CompositeItem"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CommercialRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CommercialRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CompositeItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CompositeItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
     </owl:Class>
     
 
@@ -95,6 +536,39 @@
     
 
 
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Desert -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Desert">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EducationalRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EducationalRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+        <rdfs:comment>An object that could be placed in the World</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EntityType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EntityType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike">
@@ -103,11 +577,68 @@
     
 
 
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:comment>Describes the existence condition/status of an entity in an eunum-alike way; such existence status can vary. One value is the starting/initial/&quot;primordial&quot; one, many could be intermediate and final values. Each must have an unique textual identifier (usually, a combinatino of its name and its &quot;context&quot; [like, a videogame&apos;s DLC&apos;s name]), and each individual of such &quot;enum&quot; an integer, positive, unique ID (the &quot;starting&quot; one has value of 0). In linear, chain-like structures, it can function as index too.</rdfs:comment>
     </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusDeveloping -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusDeveloping">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusEnd -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusEnd">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusStarting -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusStarting">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Glacier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Glacier">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Goal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Goal"/>
     
 
 
@@ -119,10 +650,53 @@
     
 
 
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Island -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Island">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
         <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+        <rdfs:comment>Objects that could be stored in backpacks, pockets, locks, vaults, boxes, storages, etc.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Lake -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Lake">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:comment>A living entity (person, animal, vegetable/tree, elemental, etc); may include non-traditionally-intended &quot;living&quot; things like &quot;spirits&quot;, &quot;intelligent machines&quot;, &quot;plants&quot;, &quot;self-concious artificial intelligences&quot;, etc.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#MilitaryRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#MilitaryRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Mountain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Mountain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
     </owl:Class>
     
 
@@ -135,9 +709,69 @@
     
 
 
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Place -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Place">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Street"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Plain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Plain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#PoliticalRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#PoliticalRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+    </owl:Class>
     
 
 
@@ -146,6 +780,131 @@
     <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
     </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#River -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#River">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Sea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Sea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#SentimentalRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#SentimentalRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Shore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Shore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Street -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Street">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#TransportableItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#TransportableItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#VegetableStationary -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#VegetableStationary">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Vehicle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Vehicle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Volcano -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Volcano">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Goal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregatingSentient"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        </owl:members>
+    </rdf:Description>
 </rdf:RDF>
 
 

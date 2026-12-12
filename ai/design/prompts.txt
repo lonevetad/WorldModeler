@@ -51,4 +51,33 @@ Alternatives to DAOs and Smart Contracts should be available and "toggable" / co
 
 
 
+Please expand the "03"  version, named "WorldModeler03", considering:
+- the base ontology should describe a real-world, restricted by "RolePlay Games" worldbuilding
+- sub-ontologies might be fantasy settings, thriller settings, etc as specified in some of the "design" files
+- add relevant data properties and object relations
+- buildings might have different roles, depending on its (one or more) sections; for instance, but not limited to, a building might offer a restore point, a save point, a market, a council room (guilds might use them), a laboratory, a tradepost, etcetera.
+- the "Goal" class is incomplete: it should model an "artificial intelligence" 's goal, with subjectives, requirements, resources, etc.; it basically models a Plan with intentions
+- agents (i.e., "NPCs" that might manipulate relationships, resources, items, vehicles, among many, and alter areas) might create Plans for various reasons; for instance, but not limited to: acquire resources, acquire or alter  relationships (economic-based deals, utilitarian-friendships, political sovereignity, military power, enemy/oppositors elimination, lowering other's power, empowering others, nourishing others or renewable resources ), with either egoistic or altruistic means and objectives
+
+
+Write the development documentations under the folder "ai/automatic_dev".
+
+
+The "FacilityRoles" should be a subclass of "EnumAlike", and each actual subclass of "FacilityRoles" should be an "EnumItem". Many more items of the "FacilityRoles" could be added by games' genres.
+
+
+---------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+---------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------
+
+
+
 

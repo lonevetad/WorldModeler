@@ -1,0 +1,1642 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8/"
+     xml:base="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/WorldModeler03">
+        <rdfs:label>WorldModeler03</rdfs:label>
+        <owl:versionInfo>03</owl:versionInfo>
+        <rdfs:comment>Setting-neutral, real-world-oriented RPG world model. Genre-specific concepts belong in importing modules.</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregatingSentient -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregatingSentient">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity"/>
+        <rdfs:comment>Aggregates sentient (living, somehow) beings</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:comment>Transitive aggregation/part relation, including indirect parts.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#directAggregationOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregationOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:comment>Direct membership/part relation; use this for cardinality restrictions.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#directAggregationOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusRelation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#forestMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#forestMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#VegetableStationary"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#graphAlikeRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#graphAlikeRelation">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#hasParticipant"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nationMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nationMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#directAggregationOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+        <rdfs:comment>Directly contains or governs constituent places and organizations; use specific subproperties where available.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#directAggregationOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextES -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextES">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextInSequence"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextInSequence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#nextInSequence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousES">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#previousInSequence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#price -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#price">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Currency"/>
+        <rdfs:comment>Identifies a currency denomination; use a PriceQuote to record an amount.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#requires -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#requires">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#usableFor"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceES">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusRelation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sequenceLink">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#graphAlikeRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sourceOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sourceOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource"/>
+        <rdfs:comment>Transitive source relation, including indirect sources.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#directSourceOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#sourceOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:comment>Direct source relation; use this to assert direct links.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#usableFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#usableFor"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#canInteractWith -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#canInteractWith">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name"/>
+        <rdfs:comment>Uniquely identifies an &quot;Enumeration&quot; individual and it&apos;s shared among all of its &quot;Items&quot;.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name"/>
+        <rdfs:comment>Uniquely identifies an &quot;Item&quot; individual of an &quot;Enumeration&quot; individual.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumOrdinal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumOrdinal">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumID"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID"/>
+        <rdfs:comment>Uniquely identifies an &quot;ExistenceStatus&quot; enumeration&apos;s item.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumItemID"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#esUniqueID"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Uniquely identifies an &quot;ExistenceStatus&quot; enumeration and it&apos;s shared among all of its &quot;Items&quot;.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#enumDP"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESFinal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESFinal">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESRoot -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESRoot">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESSpecial -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isESSpecial">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#existenceStatusDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isLiving -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#isLiving">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name">
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#name"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:comment>Forests (aggregation of trees), ores veins, groups of sentient beings (guilds, friends, political groups, associations, schools, etc.), herds/flocks/etc.,</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Building">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Cave -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Cave">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#City">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CompositeItem"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CommercialRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CommercialRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CompositeItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#CompositeItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Currency -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Currency">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Desert -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Desert">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EducationalRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EducationalRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity">
+        <rdfs:comment>An object that could be placed in the World</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EntityType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EntityType">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumAlike"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#EnumItem"/>
+        <rdfs:comment>Describes the existence condition/status of an entity in an eunum-alike way; such existence status can vary. One value is the starting/initial/&quot;primordial&quot; one, many could be intermediate and final values. Each must have an unique textual identifier (usually, a combinatino of its name and its &quot;context&quot; [like, a videogame&apos;s DLC&apos;s name]), and each individual of such &quot;enum&quot; an integer, positive, unique ID (the &quot;starting&quot; one has value of 0). In linear, chain-like structures, it can function as index too.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusDeveloping -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusDeveloping">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusEnd -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusEnd">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusStarting -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatusStarting">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ExistenceStatus"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Forest">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Glacier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Glacier">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Goal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Goal"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Ingredient -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Ingredient">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Island -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Island">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+        <rdfs:comment>Objects that could be stored in backpacks, pockets, locks, vaults, boxes, storages, etc.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Lake -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Lake">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:comment>A living entity (person, animal, vegetable/tree, elemental, etc); may include non-traditionally-intended &quot;living&quot; things like &quot;spirits&quot;, &quot;intelligent machines&quot;, &quot;plants&quot;, &quot;self-concious artificial intelligences&quot;, etc.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#MilitaryRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#MilitaryRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Mountain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Mountain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#MutableItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#MutableItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Nation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalArea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Aggregation"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Place"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Place -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Place">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Plain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Plain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#PoliticalRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#PoliticalRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Recipe"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Resource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ResourceSource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#River -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#River">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Sea -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Sea">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#SentimentalRelationship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#SentimentalRelationship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Relationship"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Shore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Shore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Street -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Street">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#ArtificialArea"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#TransportableItem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#TransportableItem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#UnHeldableThing"/>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#VegetableStationary -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#VegetableStationary">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#LivingEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Vehicle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Vehicle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Entity"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Item"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Volcano -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#Volcano">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#NaturalPlace"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#aggregatingSentient"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#cityMadeOf"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#memberOfRelationship"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/cronomatita/ontologies/2026/10/21/untitled-ontology-8#naturalAreaMadeOf"/>
+        </owl:members>
+    </rdf:Description>
+
+    <!-- WorldModeler03 shared RPG world vocabulary -->
+
+    <owl:ObjectProperty rdf:about="#hasParticipant">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="#Entity"/>
+        <owl:inverseOf rdf:resource="#participantInRelationship"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#participantInRelationship">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="#Relationship"/>
+        <owl:inverseOf rdf:resource="#hasParticipant"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#relationshipSubject">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#relationshipObject">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#hasRelationshipType">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="#RelationshipType"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#hasLocation">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="#Place"/>
+        <owl:inverseOf rdf:resource="#containsEntity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#containsEntity">
+        <rdfs:domain rdf:resource="#Place"/>
+        <rdfs:range rdf:resource="#Entity"/>
+        <owl:inverseOf rdf:resource="#hasLocation"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#hasSection">
+        <rdfs:domain rdf:resource="#Building"/>
+        <rdfs:range rdf:resource="#BuildingSection"/>
+        <owl:inverseOf rdf:resource="#sectionOf"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#sectionOf">
+        <rdfs:domain rdf:resource="#BuildingSection"/>
+        <rdfs:range rdf:resource="#Building"/>
+        <owl:inverseOf rdf:resource="#hasSection"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#hasFacilityRole">
+        <rdfs:domain rdf:resource="#BuildingSection"/>
+        <rdfs:range rdf:resource="#FacilityRoles"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#hasGoal">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#Goal"/>
+        <owl:inverseOf rdf:resource="#goalOwnedBy"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalOwnedBy">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#Agent"/>
+        <owl:inverseOf rdf:resource="#hasGoal"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#organizationHasGoal">
+        <rdfs:domain rdf:resource="#Organization"/>
+        <rdfs:range rdf:resource="#Goal"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#createsPlan">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#Plan"/>
+        <owl:inverseOf rdf:resource="#planCreatedBy"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#planCreatedBy">
+        <rdfs:domain rdf:resource="#Plan"/>
+        <rdfs:range rdf:resource="#Agent"/>
+        <owl:inverseOf rdf:resource="#createsPlan"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#adoptsPlan">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#Plan"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#planPursuesGoal">
+        <rdfs:domain rdf:resource="#Plan"/>
+        <rdfs:range rdf:resource="#Goal"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#planHasStatus">
+        <rdfs:domain rdf:resource="#Plan"/>
+        <rdfs:range rdf:resource="#PlanStatus"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#hasPlanStep">
+        <rdfs:domain rdf:resource="#Plan"/>
+        <rdfs:range rdf:resource="#PlanStep"/>
+        <owl:inverseOf rdf:resource="#stepPartOfPlan"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepPartOfPlan">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Plan"/>
+        <owl:inverseOf rdf:resource="#hasPlanStep"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepPrecedes">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#PlanStep"/>
+        <owl:inverseOf rdf:resource="#stepFollows"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepFollows">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#PlanStep"/>
+        <owl:inverseOf rdf:resource="#stepPrecedes"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasSubject">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasTarget">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalBenefitsAgent">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#Agent"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalTargetsRelationship">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#Relationship"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasDesiredCondition">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasRequirement">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#Requirement"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#planHasRequirement">
+        <rdfs:domain rdf:resource="#Plan"/>
+        <rdfs:range rdf:resource="#Requirement"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#requirementNeedsResource">
+        <rdfs:domain rdf:resource="#Requirement"/>
+        <rdfs:range rdf:resource="#Resource"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#requirementNeedsRelationship">
+        <rdfs:domain rdf:resource="#Requirement"/>
+        <rdfs:range rdf:resource="#Relationship"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#requirementNeedsEntity">
+        <rdfs:domain rdf:resource="#Requirement"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#requirementNeedsPlace">
+        <rdfs:domain rdf:resource="#Requirement"/>
+        <rdfs:range rdf:resource="#Place"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasMotivation">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#MotivationKind"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasStatus">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#GoalStatus"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasMeansOrientation">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#MeansOrientation"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#goalHasPreference">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="#AgentPreference"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#preferenceBelongsToAgent">
+        <rdfs:domain rdf:resource="#AgentPreference"/>
+        <rdfs:range rdf:resource="#Agent"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#preferenceFavorsCondition">
+        <rdfs:domain rdf:resource="#AgentPreference"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#agentHasIntention">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#Intention"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#intentionPursuesGoal">
+        <rdfs:domain rdf:resource="#Intention"/>
+        <rdfs:range rdf:resource="#Goal"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#intentionUsesPlan">
+        <rdfs:domain rdf:resource="#Intention"/>
+        <rdfs:range rdf:resource="#Plan"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepHasPrecondition">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepHasExpectedEffect">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepRequiresResource">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Resource"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepRequiresRelationship">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Relationship"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepTargetsEntity">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepTargetsRelationship">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Relationship"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepTargetsPlace">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Place"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stepProposesEvent">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="#Event"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#conditionHasSubject">
+        <rdfs:domain rdf:resource="#WorldCondition"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#conditionHasRelationshipType">
+        <rdfs:domain rdf:resource="#WorldCondition"/>
+        <rdfs:range rdf:resource="#RelationshipType"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#conditionHasObject">
+        <rdfs:domain rdf:resource="#WorldCondition"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#agentHasBelief">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#Belief"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#beliefConcernsCondition">
+        <rdfs:domain rdf:resource="#Belief"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#beliefHasSource">
+        <rdfs:domain rdf:resource="#Belief"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#beliefHasKnowledgeStatus">
+        <rdfs:domain rdf:resource="#Belief"/>
+        <rdfs:range rdf:resource="#KnowledgeStatus"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#hasMember">
+        <rdfs:domain rdf:resource="#Organization"/>
+        <rdfs:range rdf:resource="#Agent"/>
+        <owl:inverseOf rdf:resource="#memberOfOrganization"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#memberOfOrganization">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#Organization"/>
+        <owl:inverseOf rdf:resource="#hasMember"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#holdsOrganizationRole">
+        <rdfs:domain rdf:resource="#Agent"/>
+        <rdfs:range rdf:resource="#OrganizationRole"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#organizationControlsPlace">
+        <rdfs:domain rdf:resource="#Organization"/>
+        <rdfs:range rdf:resource="#Place"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#ownedBy">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="#Entity"/>
+        <owl:inverseOf rdf:resource="#owns"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#owns">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="#Entity"/>
+        <owl:inverseOf rdf:resource="#ownedBy"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#heldBy">
+        <rdfs:domain rdf:resource="#Item"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#hasInventory">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="#Inventory"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#inventoryStores">
+        <rdfs:domain rdf:resource="#Inventory"/>
+        <rdfs:range rdf:resource="#Item"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stockOfResource">
+        <rdfs:domain rdf:resource="#ResourceStock"/>
+        <rdfs:range rdf:resource="#Resource"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#stockLocatedAt">
+        <rdfs:domain rdf:resource="#ResourceStock"/>
+        <rdfs:range rdf:resource="#Place"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#placeHasDeposit">
+        <rdfs:domain rdf:resource="#Place"/>
+        <rdfs:range rdf:resource="#ResourceDeposit"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#depositContainsResource">
+        <rdfs:domain rdf:resource="#ResourceDeposit"/>
+        <rdfs:range rdf:resource="#Resource"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#tradesWith">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#tradeBuyer">
+        <rdfs:domain rdf:resource="#TradeTransaction"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#tradeSeller">
+        <rdfs:domain rdf:resource="#TradeTransaction"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#tradeItem">
+        <rdfs:domain rdf:resource="#TradeTransaction"/>
+        <rdfs:range rdf:resource="#Item"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#tradeCurrency">
+        <rdfs:domain rdf:resource="#TradeTransaction"/>
+        <rdfs:range rdf:resource="#Currency"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#hasPriceQuote">
+        <rdfs:domain rdf:resource="#Item"/>
+        <rdfs:range rdf:resource="#PriceQuote"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#priceQuoteCurrency">
+        <rdfs:domain rdf:resource="#PriceQuote"/>
+        <rdfs:range rdf:resource="#Currency"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#contractParty">
+        <rdfs:domain rdf:resource="#Contract"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#contractObligation">
+        <rdfs:domain rdf:resource="#Contract"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="#eventActor">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Agent"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventTarget">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventAtPlace">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Place"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventCausedBy">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Event"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventChangesCondition">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#WorldCondition"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventChangesEntity">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Entity"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventChangesPlace">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Place"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventChangesRelationship">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#Relationship"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventDerivedFromRule">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#WorldRule"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#eventHasStatus">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="#EventStatus"/>
+    </owl:ObjectProperty>
+
+    <owl:DatatypeProperty rdf:about="#stableId">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#description">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#entityCreatedAt">
+        <rdfs:domain rdf:resource="#Entity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#goalPriority">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#goalConfidence">
+        <rdfs:domain rdf:resource="#Goal"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#planDeadline">
+        <rdfs:domain rdf:resource="#Plan"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#stepOrder">
+        <rdfs:domain rdf:resource="#PlanStep"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#preferenceWeight">
+        <rdfs:domain rdf:resource="#AgentPreference"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#beliefConfidence">
+        <rdfs:domain rdf:resource="#Belief"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#beliefRecordedAt">
+        <rdfs:domain rdf:resource="#Belief"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#relationshipStrength">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#relationshipValidFrom">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#relationshipValidUntil">
+        <rdfs:domain rdf:resource="#Relationship"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#stockQuantity">
+        <rdfs:domain rdf:resource="#ResourceStock"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#stockUnit">
+        <rdfs:domain rdf:resource="#ResourceStock"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#tradeAmount">
+        <rdfs:domain rdf:resource="#TradeTransaction"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#priceQuoteAmount">
+        <rdfs:domain rdf:resource="#PriceQuote"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#eventOccurredAt">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#eventRecordedAt">
+        <rdfs:domain rdf:resource="#Event"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#conditionLiteralValue">
+        <rdfs:domain rdf:resource="#WorldCondition"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:Class rdf:about="#Agent">
+        <rdfs:subClassOf rdf:resource="#LivingEntity"/>
+        <rdfs:comment>An entity able to form goals, hold beliefs, choose actions, and participate in plans.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#PlayerCharacter">
+        <rdfs:subClassOf rdf:resource="#Agent"/>
+    </owl:Class>
+    <owl:Class rdf:about="#NonPlayerCharacter">
+        <rdfs:subClassOf rdf:resource="#Agent"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Organization">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+        <rdfs:comment>A collective actor with members, roles, goals, resources, and optional governance.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#SocialGroup">
+        <rdfs:subClassOf rdf:resource="#Organization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#EconomicOrganization">
+        <rdfs:subClassOf rdf:resource="#Organization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#PoliticalOrganization">
+        <rdfs:subClassOf rdf:resource="#Organization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#MilitaryOrganization">
+        <rdfs:subClassOf rdf:resource="#Organization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#ReligiousOrganization">
+        <rdfs:subClassOf rdf:resource="#Organization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Guild">
+        <rdfs:subClassOf rdf:resource="#EconomicOrganization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Syndicate">
+        <rdfs:subClassOf rdf:resource="#EconomicOrganization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Army">
+        <rdfs:subClassOf rdf:resource="#MilitaryOrganization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Battalion">
+        <rdfs:subClassOf rdf:resource="#MilitaryOrganization"/>
+    </owl:Class>
+    <owl:Class rdf:about="#OrganizationRole">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="#BuildingSection">
+        <rdfs:subClassOf rdf:resource="#Place"/>
+        <rdfs:comment>A separately usable area within a building; roles attach here rather than to the whole building.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#FacilityRoles">
+        <rdfs:subClassOf rdf:resource="#EnumAlike"/>
+        <rdfs:comment>Enumeration-like category for roles offered by building sections.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#FacilityRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRoles"/>
+        <rdfs:subClassOf rdf:resource="#EnumItem"/>
+        <rdfs:comment>Base class for facility-role enum items; genre modules may extend it.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#SavePointRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#RestorePointRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#MarketRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#CouncilRoomRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#LaboratoryRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#TradePostRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#InnRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+    <owl:Class rdf:about="#StorageRole">
+        <rdfs:subClassOf rdf:resource="#FacilityRole"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="#Goal">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#goalHasDesiredCondition"/>
+                <owl:someValuesFrom rdf:resource="#WorldCondition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A desired world condition from an agent or organization's perspective, with motivation and constraints.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#Plan">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#planPursuesGoal"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="#Goal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#hasPlanStep"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="#PlanStep"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class rdf:about="#PlanStep">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Intention">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Requirement">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#WorldCondition">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#AgentPreference">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Belief">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+        <rdfs:comment>A subjective claim held by an agent; it need not match authoritative world state.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#MotivationKind"/>
+    <owl:Class rdf:about="#MeansOrientation">
+        <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#SelfInterested"/>
+            <rdf:Description rdf:about="#Prosocial"/>
+            <rdf:Description rdf:about="#MixedMeans"/>
+        </owl:oneOf>
+    </owl:Class>
+    <owl:Class rdf:about="#GoalStatus">
+        <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#GoalProposed"/>
+            <rdf:Description rdf:about="#GoalActive"/>
+            <rdf:Description rdf:about="#GoalSatisfied"/>
+            <rdf:Description rdf:about="#GoalBlocked"/>
+            <rdf:Description rdf:about="#GoalAbandoned"/>
+        </owl:oneOf>
+    </owl:Class>
+    <owl:Class rdf:about="#PlanStatus">
+        <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#PlanProposed"/>
+            <rdf:Description rdf:about="#PlanActive"/>
+            <rdf:Description rdf:about="#PlanCompleted"/>
+            <rdf:Description rdf:about="#PlanFailed"/>
+            <rdf:Description rdf:about="#PlanAbandoned"/>
+        </owl:oneOf>
+    </owl:Class>
+    <owl:Class rdf:about="#KnowledgeStatus">
+        <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#Known"/>
+            <rdf:Description rdf:about="#Suspected"/>
+            <rdf:Description rdf:about="#Rumored"/>
+            <rdf:Description rdf:about="#Disputed"/>
+        </owl:oneOf>
+    </owl:Class>
+    <owl:Class rdf:about="#Event">
+        <rdfs:comment>An occurrence or proposed occurrence that may change world state; distinct from its participants and effects.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#WorldRule">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#EventStatus">
+        <owl:oneOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="#EventProposed"/>
+            <rdf:Description rdf:about="#EventCommitted"/>
+            <rdf:Description rdf:about="#EventCancelled"/>
+            <rdf:Description rdf:about="#EventSuperseded"/>
+        </owl:oneOf>
+    </owl:Class>
+    <owl:Class rdf:about="#RelationshipType"/>
+    <owl:Class rdf:about="#Friendship">
+        <rdfs:subClassOf rdf:resource="#Relationship"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Enmity">
+        <rdfs:subClassOf rdf:resource="#Relationship"/>
+    </owl:Class>
+    <owl:Class rdf:about="#LoveRelationship">
+        <rdfs:subClassOf rdf:resource="#SentimentalRelationship"/>
+    </owl:Class>
+    <owl:Class rdf:about="#PoliticalAlliance">
+        <rdfs:subClassOf rdf:resource="#PoliticalRelationship"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Betrayal">
+        <rdfs:subClassOf rdf:resource="#Relationship"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Kinship">
+        <rdfs:subClassOf rdf:resource="#Relationship"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="#Goods">
+        <rdfs:subClassOf rdf:resource="#Item"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Equipment">
+        <rdfs:subClassOf rdf:resource="#Item"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Weapon">
+        <rdfs:subClassOf rdf:resource="#Equipment"/>
+    </owl:Class>
+    <owl:Class rdf:about="#ConsumableResource">
+        <rdfs:subClassOf rdf:resource="#Resource"/>
+    </owl:Class>
+    <owl:Class rdf:about="#FoodResource">
+        <rdfs:subClassOf rdf:resource="#ConsumableResource"/>
+    </owl:Class>
+    <owl:Class rdf:about="#RawMaterial">
+        <rdfs:subClassOf rdf:resource="#Resource"/>
+    </owl:Class>
+    <owl:Class rdf:about="#IndustrialMaterial">
+        <rdfs:subClassOf rdf:resource="#RawMaterial"/>
+    </owl:Class>
+    <owl:Class rdf:about="#BrewingIngredient">
+        <rdfs:subClassOf rdf:resource="#Ingredient"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Catalyst">
+        <rdfs:subClassOf rdf:resource="#Resource"/>
+    </owl:Class>
+    <owl:Class rdf:about="#PreciousItem">
+        <rdfs:subClassOf rdf:resource="#Goods"/>
+    </owl:Class>
+    <owl:Class rdf:about="#ResourceDeposit">
+        <rdfs:subClassOf rdf:resource="#ResourceSource"/>
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <rdf:Description rdf:about="#ResourceSource">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="#Recipe">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </rdf:Description>
+    <owl:Class rdf:about="#ResourceStock">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Inventory">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#TradeTransaction">
+        <rdfs:subClassOf rdf:resource="#Event"/>
+    </owl:Class>
+    <owl:Class rdf:about="#PriceQuote">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Contract">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </owl:Class>
+
+    <owl:NamedIndividual rdf:about="#SelfInterested">
+        <rdf:type rdf:resource="#MeansOrientation"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Prosocial">
+        <rdf:type rdf:resource="#MeansOrientation"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#MixedMeans">
+        <rdf:type rdf:resource="#MeansOrientation"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#GoalProposed"><rdf:type rdf:resource="#GoalStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#GoalActive"><rdf:type rdf:resource="#GoalStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#GoalSatisfied"><rdf:type rdf:resource="#GoalStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#GoalBlocked"><rdf:type rdf:resource="#GoalStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#GoalAbandoned"><rdf:type rdf:resource="#GoalStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#PlanProposed"><rdf:type rdf:resource="#PlanStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#PlanActive"><rdf:type rdf:resource="#PlanStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#PlanCompleted"><rdf:type rdf:resource="#PlanStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#PlanFailed"><rdf:type rdf:resource="#PlanStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#PlanAbandoned"><rdf:type rdf:resource="#PlanStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Known"><rdf:type rdf:resource="#KnowledgeStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Suspected"><rdf:type rdf:resource="#KnowledgeStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Rumored"><rdf:type rdf:resource="#KnowledgeStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Disputed"><rdf:type rdf:resource="#KnowledgeStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#EventProposed"><rdf:type rdf:resource="#EventStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#EventCommitted"><rdf:type rdf:resource="#EventStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#EventCancelled"><rdf:type rdf:resource="#EventStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#EventSuperseded"><rdf:type rdf:resource="#EventStatus"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#ResourceAcquisition"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#EconomicGain"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#RelationshipFormation"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#RelationshipAlteration"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#PoliticalSovereignty"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#MilitaryPower"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#OppositionRemoval"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#ReduceOthersPower"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#EmpowerOthers"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#NourishOthers"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#RenewableResourceStewardship"><rdf:type rdf:resource="#MotivationKind"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#SavePoint"><rdf:type rdf:resource="#SavePointRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#RestorePoint"><rdf:type rdf:resource="#RestorePointRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Market"><rdf:type rdf:resource="#MarketRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#CouncilRoom"><rdf:type rdf:resource="#CouncilRoomRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Laboratory"><rdf:type rdf:resource="#LaboratoryRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#TradePost"><rdf:type rdf:resource="#TradePostRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Inn"><rdf:type rdf:resource="#InnRole"/></owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="#Storage"><rdf:type rdf:resource="#StorageRole"/></owl:NamedIndividual>
+
+    <rdf:Description rdf:about="#Relationship">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#hasParticipant"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="#Entity"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </rdf:Description>
+    <rdf:Description rdf:about="#CompositeItem">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#directAggregationOf"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="#Item"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </rdf:Description>
+    <rdf:Description rdf:about="#Item">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="#UnHeldableThing">
+        <rdfs:subClassOf rdf:resource="#Entity"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="#ArtificialArea">
+        <rdfs:subClassOf rdf:resource="#Place"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="#NaturalArea">
+        <rdfs:subClassOf rdf:resource="#Place"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="#Building">
+        <rdfs:subClassOf rdf:resource="#ArtificialArea"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="#Street">
+        <rdfs:subClassOf rdf:resource="#Place"/>
+    </rdf:Description>
+
+</rdf:RDF>
+
